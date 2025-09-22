@@ -1,0 +1,4 @@
+<resources>
+    <string name="channel_name">Alerts</string>
+    <string name="channel_description">Alert notifications</string>
+</resources>
